@@ -1,0 +1,343 @@
+"species","predicted_by","anthropogenic_roosting_ability","fam","biogeographical_realm","citation_count","virus_citation_count"
+"Ametrida centurio","both","missing","PHYLLOSTOMIDAE","Neotropical",0,0
+"Anoura canishina","both","no","PHYLLOSTOMIDAE","missing",0,0
+"Anoura caudifer","both","no","PHYLLOSTOMIDAE","Neotropical",6,1
+"Anoura cultrata","both","yes","PHYLLOSTOMIDAE","Neotropical",1,0
+"Anoura geoffroyi","both","no","PHYLLOSTOMIDAE","Neotropical",15,0
+"Artibeus concolor","both","missing","PHYLLOSTOMIDAE","Neotropical",0,0
+"Artibeus hirsutus","both","yes","PHYLLOSTOMIDAE","Neotropical",3,0
+"Asellia tridens","both","yes","HIPPOSIDERIDAE","Afrotropical, Indomalayan, Palearctic",5,0
+"Balantiopteryx plicata","both","yes","EMBALLONURIDAE","Neotropical",6,0
+"Barbastella leucomelas","both","yes","VESPERTILIONIDAE","Indomalayan, Palearctic",1,0
+"Bauerus dubiaquercus","both","yes","VESPERTILIONIDAE","Neotropical",0,0
+"Cardioderma cor","both","yes","MEGADERMATIDAE","Afrotropical",3,0
+"Carollia castanea","both","no","PHYLLOSTOMIDAE","Neotropical",4,1
+"Carollia sowelli","both","yes","PHYLLOSTOMIDAE","Neotropical",8,1
+"Centronycteris maximiliani","both","no","EMBALLONURIDAE","Neotropical",3,0
+"Centurio senex","both","no","PHYLLOSTOMIDAE","Neotropical",1,0
+"Chaerephon ansorgei","both","yes","MOLOSSIDAE","Afrotropical",0,0
+"Chaerephon bemmeleni","both","no","MOLOSSIDAE","Afrotropical",0,0
+"Chaerephon bivittatus","both","yes","MOLOSSIDAE","Afrotropical",1,0
+"Chaerephon jobensis","both","yes","MOLOSSIDAE","Australasian",0,0
+"Chaerephon major","both","yes","MOLOSSIDAE","Afrotropical",0,0
+"Chaerephon nigeriae","both","yes","MOLOSSIDAE","Afrotropical",1,1
+"Chalinolobus gouldii","both","yes","VESPERTILIONIDAE","Australasian",15,1
+"Chalinolobus morio","both","yes","VESPERTILIONIDAE","Australasian",2,0
+"Chalinolobus tuberculatus","both","no","VESPERTILIONIDAE","Australasian",4,1
+"Cheiromeles torquatus","both","yes","MOLOSSIDAE","Indomalayan",3,0
+"Chiroderma salvini","both","yes","PHYLLOSTOMIDAE","Neotropical",0,0
+"Chiroderma trinitatum","both","no","PHYLLOSTOMIDAE","Neotropical",1,0
+"Chiroderma villosum","both","yes","PHYLLOSTOMIDAE","Neotropical",5,0
+"Choeroniscus godmani","both","missing","PHYLLOSTOMIDAE","Neotropical",2,1
+"Choeronycteris mexicana","both","yes","PHYLLOSTOMIDAE","Nearctic, Neotropical",10,0
+"Cloeotis percivali","both","yes","HIPPOSIDERIDAE","Afrotropical",0,0
+"Coelops frithii","both","yes","HIPPOSIDERIDAE","Indomalayan",1,0
+"Coleura afra","both","yes","EMBALLONURIDAE","Afrotropical",4,1
+"Cormura brevirostris","both","yes","EMBALLONURIDAE","Neotropical",3,0
+"Corynorhinus mexicanus","both","yes","VESPERTILIONIDAE","Neotropical",5,0
+"Corynorhinus rafinesquii","both","yes","VESPERTILIONIDAE","Nearctic",8,1
+"Cynomops greenhalli","both","yes","MOLOSSIDAE","Neotropical",0,0
+"Cynomops paranus","both","missing","MOLOSSIDAE","Neotropical",0,0
+"Cynomops planirostris","both","yes","MOLOSSIDAE","Neotropical",3,0
+"Cynopterus titthaecheilus","both","yes","PTEROPODIDAE","Australasian, Indomalayan",3,1
+"Dermanura anderseni","both","no","PHYLLOSTOMIDAE","Neotropical",1,0
+"Dermanura aztecus","both","yes","PHYLLOSTOMIDAE","Neotropical",0,0
+"Dermanura bogotensis","both","no","PHYLLOSTOMIDAE","Neotropical",0,0
+"Dermanura glaucus","both","no","PHYLLOSTOMIDAE","Neotropical",0,0
+"Dermanura gnomus","both","no","PHYLLOSTOMIDAE","Neotropical",0,0
+"Dermanura rava","both","missing","PHYLLOSTOMIDAE","Nearctic",0,0
+"Dermanura toltecus","both","yes","PHYLLOSTOMIDAE","Neotropical",0,0
+"Diclidurus ingens","both","yes","EMBALLONURIDAE","Neotropical",0,0
+"Diclidurus scutatus","both","no","EMBALLONURIDAE","Neotropical",0,0
+"Enchisthenes hartii","both","no","PHYLLOSTOMIDAE","Nearctic, Neotropical",2,0
+"Epomophorus crypturus","both","no","PTEROPODIDAE","Afrotropical",1,0
+"Epomophorus gambianus","both","no","PTEROPODIDAE","Afrotropical",14,8
+"Epomophorus minimus","both","missing","PTEROPODIDAE","Afrotropical",0,0
+"Eptesicus andinus","both","missing","VESPERTILIONIDAE","Neotropical",0,0
+"Eptesicus bottae","both","yes","VESPERTILIONIDAE","missing",2,0
+"Eptesicus gobiensis","both","yes","VESPERTILIONIDAE","Palearctic",0,0
+"Eptesicus hottentotus","both","yes","VESPERTILIONIDAE","Afrotropical",3,0
+"Eptesicus nilssonii","both","yes","VESPERTILIONIDAE","Palearctic",19,3
+"Eumops dabbenei","both","yes","MOLOSSIDAE","Neotropical",0,0
+"Eumops floridanus","both","yes","MOLOSSIDAE","Nearctic",0,0
+"Eumops hansae","both","no","MOLOSSIDAE","Neotropical",0,0
+"Eumops trumbulli","both","yes","MOLOSSIDAE","Neotropical",0,0
+"Eumops underwoodi","both","no","MOLOSSIDAE","Nearctic, Neotropical",0,0
+"Falsistrellus affinis","both","yes","VESPERTILIONIDAE","Indomalayan",0,0
+"Furipterus horrens","both","no","FURIPTERIDAE","Neotropical",2,0
+"Glauconycteris variegata","both","yes","VESPERTILIONIDAE","Afrotropical",0,0
+"Glischropus tylopus","both","no","VESPERTILIONIDAE","missing",1,0
+"Glossophaga commissarisi","both","yes","PHYLLOSTOMIDAE","Neotropical",7,0
+"Glossophaga leachii","both","yes","PHYLLOSTOMIDAE","Neotropical",0,0
+"Glyphonycteris behnii","both","missing","PHYLLOSTOMIDAE","Neotropical",0,0
+"Glyphonycteris daviesi","both","no","PHYLLOSTOMIDAE","Neotropical",0,0
+"Glyphonycteris sylvestris","both","no","PHYLLOSTOMIDAE","Neotropical",1,0
+"Harpiocephalus harpia","both","no","VESPERTILIONIDAE","missing",2,0
+"Harpiocephalus mordax","both","no","VESPERTILIONIDAE","missing",0,0
+"Hipposideros ater","both","yes","HIPPOSIDERIDAE","missing",1,0
+"Hipposideros beatus","both","yes","HIPPOSIDERIDAE","Afrotropical",1,0
+"Hipposideros bicolor","both","no","HIPPOSIDERIDAE","missing",6,1
+"Hipposideros cineraceus","both","no","HIPPOSIDERIDAE","Indomalayan",1,1
+"Hipposideros commersoni","both","no","HIPPOSIDERIDAE","Afrotropical",6,3
+"Hipposideros cyclops","both","yes","HIPPOSIDERIDAE","Afrotropical",5,1
+"Hipposideros diadema","both","yes","HIPPOSIDERIDAE","Australasian, Indomalayan",9,1
+"Hipposideros fuliginosus","both","no","HIPPOSIDERIDAE","Afrotropical",1,0
+"Hipposideros fulvus","both","yes","HIPPOSIDERIDAE","Indomalayan",7,0
+"Hipposideros galeritus","both","yes","HIPPOSIDERIDAE","Indomalayan",2,0
+"Hipposideros gigas","both","no","HIPPOSIDERIDAE","Afrotropical",3,2
+"Hipposideros jonesi","both","yes","HIPPOSIDERIDAE","Afrotropical",0,0
+"Hipposideros lankadiva","both","yes","HIPPOSIDERIDAE","Indomalayan",3,0
+"Hipposideros speoris","both","yes","HIPPOSIDERIDAE","Indomalayan",10,0
+"Hipposideros turpis","both","yes","HIPPOSIDERIDAE","missing",1,0
+"Hipposideros vittatus","both","yes","HIPPOSIDERIDAE","Afrotropical",2,2
+"Histiotus alienus","both","missing","VESPERTILIONIDAE","Neotropical",0,0
+"Histiotus laephotis","both","yes","VESPERTILIONIDAE","Neotropical",0,0
+"Histiotus magellanicus","both","no","VESPERTILIONIDAE","Neotropical",0,0
+"Hylonycteris underwoodi","both","yes","PHYLLOSTOMIDAE","Neotropical",4,0
+"Hypsugo anchietae","both","no","VESPERTILIONIDAE","Afrotropical",0,0
+"Ia io","both","no","VESPERTILIONIDAE","Indomalayan",12,3
+"Idionycteris phyllotis","both","yes","VESPERTILIONIDAE","Nearctic",0,0
+"Kerivoula argentata","both","yes","VESPERTILIONIDAE","Afrotropical",0,0
+"Kerivoula lanosa","both","no","VESPERTILIONIDAE","Afrotropical",0,0
+"Kerivoula picta","both","yes","VESPERTILIONIDAE","Indomalayan",0,0
+"Laephotis wintoni","both","no","VESPERTILIONIDAE","Afrotropical",1,0
+"Lampronycteris brachyotis","both","yes","PHYLLOSTOMIDAE","Neotropical",1,0
+"Lasiurus egregius","both","missing","VESPERTILIONIDAE","Neotropical",0,0
+"Lavia frons","both","yes","MEGADERMATIDAE","Afrotropical",2,0
+"Leptonycteris yerbabuenae","both","no","PHYLLOSTOMIDAE","Nearctic, Neotropical",26,0
+"Lichonycteris obscura","both","no","PHYLLOSTOMIDAE","Neotropical",0,0
+"Lonchophylla mordax","both","no","PHYLLOSTOMIDAE","Neotropical",2,0
+"Lonchorhina aurita","both","yes","PHYLLOSTOMIDAE","Neotropical",5,0
+"Lophostoma brasiliense","both","no","PHYLLOSTOMIDAE","Neotropical",0,0
+"Lophostoma carrikeri","both","no","PHYLLOSTOMIDAE","Neotropical",2,0
+"Lophostoma silvicolum","both","no","PHYLLOSTOMIDAE","Neotropical",5,0
+"Lophostoma yasuni","both","no","PHYLLOSTOMIDAE","Neotropical",0,0
+"Macroderma gigas","both","yes","MEGADERMATIDAE","Australasian",16,0
+"Macroglossus minimus","both","yes","PTEROPODIDAE","Australasian, Indomalayan",6,0
+"Macrophyllum macrophyllum","both","yes","PHYLLOSTOMIDAE","Neotropical",4,0
+"Macrotus waterhousii","both","yes","PHYLLOSTOMIDAE","Neotropical",16,0
+"Megaderma lyra","both","yes","MEGADERMATIDAE","Indomalayan",37,4
+"Megaderma spasma","both","yes","MEGADERMATIDAE","Indomalayan",7,1
+"Megaerops ecaudatus","both","missing","PTEROPODIDAE","Indomalayan",2,0
+"Megaloglossus woermanni","both","yes","PTEROPODIDAE","Afrotropical",3,0
+"Mesophylla macconnelli","both","no","PHYLLOSTOMIDAE","Neotropical",0,0
+"Micronycteris megalotis","both","yes","PHYLLOSTOMIDAE","Neotropical",1,0
+"Micronycteris microtis","both","yes","PHYLLOSTOMIDAE","Neotropical",10,0
+"Micronycteris minuta","both","yes","PHYLLOSTOMIDAE","Neotropical",1,0
+"Mimetillus moloneyi","both","yes","VESPERTILIONIDAE","Afrotropical",0,0
+"Mimon bennettii","both","yes","PHYLLOSTOMIDAE","Neotropical",2,0
+"Mimon cozumelae","both","yes","PHYLLOSTOMIDAE","Neotropical",2,0
+"Mimon crenulatum","both","no","PHYLLOSTOMIDAE","Neotropical",4,0
+"Miniopterus australis","both","yes","MINIOPTERIDAE","Australasian, Indomalayan",3,0
+"Miniopterus fraterculus","both","yes","MINIOPTERIDAE","Afrotropical",0,0
+"Miniopterus magnater","both","no","MINIOPTERIDAE","Australasian, Indomalayan",6,4
+"Miniopterus pusillus","both","yes","MINIOPTERIDAE","Indomalayan",5,5
+"Molossops mattogrossensis","both","no","MOLOSSIDAE","Neotropical",0,0
+"Molossops temminckii","both","yes","MOLOSSIDAE","Neotropical",4,0
+"Molossus aztecus","both","yes","MOLOSSIDAE","Neotropical",0,0
+"Molossus barnesi","both","yes","MOLOSSIDAE","Neotropical",0,0
+"Molossus coibensis","both","yes","MOLOSSIDAE","Neotropical",1,0
+"Molossus currentium","both","yes","MOLOSSIDAE","Neotropical",2,0
+"Mops brachypterus","both","yes","MOLOSSIDAE","Afrotropical",0,0
+"Mops congicus","both","no","MOLOSSIDAE","Afrotropical",0,0
+"Mops midas","both","yes","MOLOSSIDAE","Afrotropical",0,0
+"Mops niveiventer","both","yes","MOLOSSIDAE","Afrotropical",0,0
+"Mops thersites","both","yes","MOLOSSIDAE","Afrotropical",0,0
+"Mormoops megalophylla","both","yes","MORMOOPIDAE","Nearctic, Neotropical",11,0
+"Mormopterus beccarii","both","yes","MOLOSSIDAE","Australasian",0,0
+"Mormopterus planiceps","both","yes","MOLOSSIDAE","missing",2,0
+"Murina bicolor","both","yes","VESPERTILIONIDAE","Indomalayan",0,0
+"Murina cyclotis","both","no","VESPERTILIONIDAE","Indomalayan",1,0
+"Murina hilgendorfi","both","yes","VESPERTILIONIDAE","Palearctic",4,1
+"Murina huttoni","both","no","VESPERTILIONIDAE","Indomalayan",1,0
+"Murina tubinaris","both","no","VESPERTILIONIDAE","missing",0,0
+"Murina ussuriensis","both","no","VESPERTILIONIDAE","missing",4,0
+"Myotis aelleni","both","yes","VESPERTILIONIDAE","Neotropical",1,0
+"Myotis alcathoe","both","no","VESPERTILIONIDAE","Palearctic",3,0
+"Myotis altarium","both","no","VESPERTILIONIDAE","Indomalayan, Palearctic",4,0
+"Myotis atacamensis","both","yes","VESPERTILIONIDAE","Neotropical",0,0
+"Myotis auriculus","both","yes","VESPERTILIONIDAE","Nearctic, Neotropical",1,0
+"Myotis australis","both","missing","VESPERTILIONIDAE","Australasian",0,0
+"Myotis bechsteinii","both","yes","VESPERTILIONIDAE","Palearctic",33,1
+"Myotis blythii","both","yes","VESPERTILIONIDAE","Palearctic",16,4
+"Myotis bocagii","both","no","VESPERTILIONIDAE","Afrotropical",0,0
+"Myotis bombinus","both","yes","VESPERTILIONIDAE","Palearctic",4,1
+"Myotis brandtii","both","yes","VESPERTILIONIDAE","missing",24,6
+"Myotis capaccinii","both","no","VESPERTILIONIDAE","Palearctic",13,2
+"Myotis chinensis","both","no","VESPERTILIONIDAE","Indomalayan, Palearctic",3,0
+"Myotis elegans","both","missing","VESPERTILIONIDAE","Neotropical",0,0
+"Myotis escalerai","both","yes","VESPERTILIONIDAE","Palearctic",3,0
+"Myotis flavus","both","yes","VESPERTILIONIDAE","missing",0,0
+"Myotis formosus","both","yes","VESPERTILIONIDAE","missing",2,1
+"Myotis fortidens","both","yes","VESPERTILIONIDAE","Neotropical",0,0
+"Myotis horsfieldii","both","yes","VESPERTILIONIDAE","Indomalayan",3,3
+"Myotis ikonnikovi","both","yes","VESPERTILIONIDAE","Palearctic",4,0
+"Myotis insularum","both","missing","VESPERTILIONIDAE","Oceanian",0,0
+"Myotis keaysi","both","yes","VESPERTILIONIDAE","Neotropical",2,0
+"Myotis laniger","both","no","VESPERTILIONIDAE","Indomalayan, Palearctic",1,0
+"Myotis longipes","both","yes","VESPERTILIONIDAE","Indomalayan",0,0
+"Myotis melanorhinus","both","yes","VESPERTILIONIDAE","Nearctic, Neotropical",0,0
+"Myotis midastactus","both","yes","VESPERTILIONIDAE","Neotropical",1,0
+"Myotis montivagus","both","missing","VESPERTILIONIDAE","missing",1,0
+"Myotis muricola","both","no","VESPERTILIONIDAE","missing",1,0
+"Myotis occultus","both","yes","VESPERTILIONIDAE","Nearctic, Neotropical",1,1
+"Myotis oxyotus","both","no","VESPERTILIONIDAE","Neotropical",2,0
+"Myotis pequinius","both","yes","VESPERTILIONIDAE","Palearctic",4,2
+"Myotis planiceps","both","no","VESPERTILIONIDAE","Neotropical",0,0
+"Myotis pruinosus","both","no","VESPERTILIONIDAE","Palearctic",2,0
+"Myotis ruber","both","yes","VESPERTILIONIDAE","Neotropical",2,0
+"Myotis schaubi","both","yes","VESPERTILIONIDAE","Palearctic",0,0
+"Myotis sicarius","both","missing","VESPERTILIONIDAE","Indomalayan",0,0
+"Myotis siligorensis","both","yes","VESPERTILIONIDAE","Indomalayan",2,0
+"Myotis simus","both","yes","VESPERTILIONIDAE","Neotropical",2,0
+"Myotis sodalis","both","yes","VESPERTILIONIDAE","Nearctic",18,0
+"Myotis tricolor","both","yes","VESPERTILIONIDAE","Afrotropical",3,0
+"Myotis vivesi","both","yes","VESPERTILIONIDAE","Nearctic",9,0
+"Myotis welwitschii","both","yes","VESPERTILIONIDAE","Afrotropical",0,0
+"Nanonycteris veldkampii","both","no","PTEROPODIDAE","Afrotropical",1,1
+"Natalus lanatus","both","yes","NATALIDAE","Neotropical",0,0
+"Natalus mexicanus","both","yes","NATALIDAE","Neotropical",1,0
+"Natalus saturatus","both","missing","NATALIDAE","Neotropical",0,0
+"Neoromicia capensis","both","yes","VESPERTILIONIDAE","Afrotropical",5,4
+"Neoromicia nana","both","yes","VESPERTILIONIDAE","Afrotropical",5,1
+"Neoromicia rendalli","both","yes","VESPERTILIONIDAE","Afrotropical",1,0
+"Neoromicia somalica","both","yes","VESPERTILIONIDAE","Afrotropical",0,0
+"Neoromicia tenuipinnis","both","yes","VESPERTILIONIDAE","Afrotropical",0,0
+"Noctilio albiventris","both","yes","NOCTILIONIDAE","Neotropical",22,1
+"Noctilio leporinus","both","yes","NOCTILIONIDAE","Neotropical",20,0
+"Nyctalus aviator","both","yes","VESPERTILIONIDAE","Palearctic",2,0
+"Nyctalus lasiopterus","both","yes","VESPERTILIONIDAE","Palearctic",10,1
+"Nyctalus leisleri","both","yes","VESPERTILIONIDAE","Palearctic",13,1
+"Nyctalus plancyi","both","yes","VESPERTILIONIDAE","Indomalayan, Palearctic",9,0
+"Nycteris arge","both","yes","NYCTERIDAE","Afrotropical",0,0
+"Nycteris grandis","both","yes","NYCTERIDAE","Afrotropical",1,0
+"Nycteris hispida","both","yes","NYCTERIDAE","Afrotropical",3,0
+"Nycteris intermedia","both","yes","NYCTERIDAE","Afrotropical",0,0
+"Nycteris macrotis","both","yes","NYCTERIDAE","Afrotropical",1,0
+"Nycteris major","both","yes","NYCTERIDAE","Afrotropical",0,0
+"Nycteris nana","both","yes","NYCTERIDAE","Afrotropical",1,1
+"Nycticeinops schlieffeni","both","yes","VESPERTILIONIDAE","Afrotropical, Palearctic",0,0
+"Nyctinomops aurispinosus","both","yes","MOLOSSIDAE","Neotropical",0,0
+"Nyctinomops femorosaccus","both","yes","MOLOSSIDAE","Nearctic, Neotropical",1,0
+"Nyctophilus corbeni","both","no","VESPERTILIONIDAE","missing",0,0
+"Nyctophilus geoffroyi","both","yes","VESPERTILIONIDAE","Australasian",11,0
+"Nyctophilus gouldi","both","yes","VESPERTILIONIDAE","Australasian",12,0
+"Nyctophilus timoriensis","both","no","VESPERTILIONIDAE","missing",0,0
+"Otonycteris hemprichii","both","yes","VESPERTILIONIDAE","Afrotropical, Indomalayan, Palearctic",7,0
+"Peropteryx kappleri","both","yes","EMBALLONURIDAE","Neotropical",4,0
+"Peropteryx leucoptera","both","no","EMBALLONURIDAE","Neotropical",0,0
+"Phylloderma stenops","both","missing","PHYLLOSTOMIDAE","Neotropical",1,0
+"Phyllostomus elongatus","both","yes","PHYLLOSTOMIDAE","Neotropical",1,0
+"Phyllostomus latifolius","both","no","PHYLLOSTOMIDAE","Neotropical",1,0
+"Pipistrellus abramus","both","yes","VESPERTILIONIDAE","Indomalayan, Palearctic",37,8
+"Pipistrellus cadornae","both","yes","VESPERTILIONIDAE","Indomalayan",0,0
+"Pipistrellus ceylonicus","both","yes","VESPERTILIONIDAE","Indomalayan",2,2
+"Pipistrellus coromandra","both","yes","VESPERTILIONIDAE","Indomalayan",3,1
+"Pipistrellus deserti","both","yes","VESPERTILIONIDAE","Afrotropical, Palearctic",0,0
+"Pipistrellus javanicus","both","yes","VESPERTILIONIDAE","Indomalayan",4,1
+"Pipistrellus paterculus","both","yes","VESPERTILIONIDAE","Indomalayan",0,0
+"Pipistrellus pulveratus","both","yes","VESPERTILIONIDAE","Indomalayan, Palearctic",0,0
+"Pipistrellus rueppellii","both","yes","VESPERTILIONIDAE","Afrotropical, Palearctic",1,0
+"Pipistrellus rusticus","both","yes","VESPERTILIONIDAE","Afrotropical",1,0
+"Pipistrellus tenuis","both","yes","VESPERTILIONIDAE","Indomalayan",1,0
+"Platalina genovensium","both","yes","PHYLLOSTOMIDAE","Neotropical",0,0
+"Platyrrhinus brachycephalus","both","no","PHYLLOSTOMIDAE","Neotropical",0,0
+"Platyrrhinus dorsalis","both","no","PHYLLOSTOMIDAE","Neotropical",1,0
+"Platyrrhinus helleri","both","yes","PHYLLOSTOMIDAE","Nearctic, Neotropical",3,0
+"Platyrrhinus infuscus","both","no","PHYLLOSTOMIDAE","Neotropical",0,0
+"Platyrrhinus ismaeli","both","no","PHYLLOSTOMIDAE","Neotropical",0,0
+"Platyrrhinus recifinus","both","no","PHYLLOSTOMIDAE","Neotropical",0,0
+"Platyrrhinus vittatus","both","no","PHYLLOSTOMIDAE","Neotropical",0,0
+"Plecotus kolombatovici","both","yes","VESPERTILIONIDAE","Palearctic",0,0
+"Plecotus macrobullaris","both","yes","VESPERTILIONIDAE","Palearctic",3,0
+"Plecotus sacrimontis","both","yes","VESPERTILIONIDAE","Palearctic",0,0
+"Promops centralis","both","no","MOLOSSIDAE","Neotropical",0,0
+"Promops nasutus","both","yes","MOLOSSIDAE","Neotropical",1,0
+"Pteronotus gymnonotus","both","no","MORMOOPIDAE","Neotropical",2,0
+"Pteronotus parnellii","both","yes","MORMOOPIDAE","Neotropical",144,2
+"Pteronotus personatus","both","yes","MORMOOPIDAE","Neotropical",10,0
+"Pteropus tonganus","both","no","PTEROPODIDAE","Australasian, Oceanian",2,1
+"Pygoderma bilabiatum","both","yes","PHYLLOSTOMIDAE","Neotropical",1,0
+"Rhinolophus alcyone","both","yes","RHINOLOPHIDAE","Afrotropical",1,0
+"Rhinolophus bocharicus","both","yes","RHINOLOPHIDAE","Palearctic",0,0
+"Rhinolophus borneensis","both","no","RHINOLOPHIDAE","Indomalayan",0,0
+"Rhinolophus capensis","both","yes","RHINOLOPHIDAE","Afrotropical",10,0
+"Rhinolophus chaseni","both","no","RHINOLOPHIDAE","Indomalayan",0,0
+"Rhinolophus coelophyllus","both","no","RHINOLOPHIDAE","Indomalayan",0,0
+"Rhinolophus darlingi","both","yes","RHINOLOPHIDAE","Afrotropical",1,0
+"Rhinolophus denti","both","yes","RHINOLOPHIDAE","Afrotropical",0,0
+"Rhinolophus fumigatus","both","yes","RHINOLOPHIDAE","Afrotropical",0,0
+"Rhinolophus hildebrandtii","both","yes","RHINOLOPHIDAE","Afrotropical",3,2
+"Rhinolophus lepidus","both","yes","RHINOLOPHIDAE","Indomalayan",4,1
+"Rhinolophus luctus","both","yes","RHINOLOPHIDAE","Indomalayan",2,0
+"Rhinolophus malayanus","both","no","RHINOLOPHIDAE","Indomalayan",2,2
+"Rhinolophus megaphyllus","both","yes","RHINOLOPHIDAE","Australasian",1,0
+"Rhinolophus mitratus","both","missing","RHINOLOPHIDAE","Indomalayan",0,0
+"Rhinolophus osgoodi","both","no","RHINOLOPHIDAE","Palearctic",0,0
+"Rhinolophus paradoxolophus","both","no","RHINOLOPHIDAE","Indomalayan",0,0
+"Rhinolophus sedulus","both","yes","RHINOLOPHIDAE","Indomalayan",1,0
+"Rhinolophus shameli","both","no","RHINOLOPHIDAE","Indomalayan",2,2
+"Rhinolophus simulator","both","yes","RHINOLOPHIDAE","Afrotropical",2,0
+"Rhinolophus subbadius","both","no","RHINOLOPHIDAE","Indomalayan",0,0
+"Rhinolophus swinnyi","both","yes","RHINOLOPHIDAE","Afrotropical",2,0
+"Rhinolophus trifoliatus","both","no","RHINOLOPHIDAE","Indomalayan",0,0
+"Rhinolophus yunanensis","both","yes","RHINOLOPHIDAE","Indomalayan",0,0
+"Rhinophylla fischerae","both","missing","PHYLLOSTOMIDAE","Neotropical",0,0
+"Rhinopoma hardwickii","both","yes","RHINOPOMATIDAE","Afrotropical, Palearctic",5,1
+"Rhinopoma microphyllum","both","yes","RHINOPOMATIDAE","Afrotropical, Palearctic",7,0
+"Rhinopoma muscatellum","both","yes","RHINOPOMATIDAE","Indomalayan",2,0
+"Rhogeessa bickhami","both","missing","VESPERTILIONIDAE","Neotropical",0,0
+"Rhogeessa io","both","missing","VESPERTILIONIDAE","Neotropical",1,0
+"Rhogeessa menchuae","both","missing","VESPERTILIONIDAE","Neotropical",0,0
+"Rhogeessa mira","both","missing","VESPERTILIONIDAE","Nearctic",0,0
+"Rhogeessa parvula","both","no","VESPERTILIONIDAE","Neotropical",1,1
+"Rhynchonycteris naso","both","yes","EMBALLONURIDAE","Neotropical",5,0
+"Rousettus lanosus","both","yes","PTEROPODIDAE","Afrotropical",2,0
+"Saccolaimus peli","both","no","EMBALLONURIDAE","Afrotropical",0,0
+"Saccopteryx bilineata","both","yes","EMBALLONURIDAE","Neotropical",20,0
+"Saccopteryx canescens","both","no","EMBALLONURIDAE","Neotropical",0,0
+"Saccopteryx leptura","both","no","EMBALLONURIDAE","Neotropical",2,0
+"Sauromys petrophilus","both","no","MOLOSSIDAE","Afrotropical",1,0
+"Scotoecus albofuscus","both","no","VESPERTILIONIDAE","Afrotropical",0,0
+"Scotoecus hirundo","both","yes","VESPERTILIONIDAE","Afrotropical",1,0
+"Scotoecus pallidus","both","yes","VESPERTILIONIDAE","Indomalayan",0,0
+"Scotomanes ornatus","both","no","VESPERTILIONIDAE","Indomalayan",0,0
+"Scotophilus dinganii","both","yes","VESPERTILIONIDAE","Afrotropical",1,0
+"Scotophilus heathii","both","yes","VESPERTILIONIDAE","Indomalayan",5,2
+"Scotophilus leucogaster","both","yes","VESPERTILIONIDAE","Afrotropical",3,0
+"Scotophilus nucella","both","missing","VESPERTILIONIDAE","Afrotropical",0,0
+"Scotophilus nux","both","missing","VESPERTILIONIDAE","Afrotropical",0,0
+"Scotophilus viridis","both","no","VESPERTILIONIDAE","Afrotropical",0,0
+"Scotorepens balstoni","both","yes","VESPERTILIONIDAE","Australasian",1,0
+"Scotorepens greyii","both","yes","VESPERTILIONIDAE","Australasian",0,0
+"Scotozous dormeri","both","yes","VESPERTILIONIDAE","Indomalayan",1,0
+"Sturnira bogotensis","both","missing","PHYLLOSTOMIDAE","Neotropical",0,0
+"Sturnira erythromos","both","no","PHYLLOSTOMIDAE","Neotropical",1,0
+"Sturnira ludovici","both","yes","PHYLLOSTOMIDAE","Neotropical",2,0
+"Sturnira magna","both","missing","PHYLLOSTOMIDAE","Neotropical",0,0
+"Sturnira oporaphilum","both","missing","PHYLLOSTOMIDAE","Neotropical",1,0
+"Sturnira tildae","both","no","PHYLLOSTOMIDAE","Neotropical",0,0
+"Syconycteris australis","both","no","PTEROPODIDAE","Australasian",5,0
+"Tadarida aegyptiaca","both","yes","MOLOSSIDAE","Afrotropical, Indomalayan, Palearctic",2,0
+"Tadarida australis","both","yes","MOLOSSIDAE","Australasian",2,0
+"Tadarida fulminans","both","no","MOLOSSIDAE","Afrotropical",0,0
+"Tadarida insignis","both","yes","MOLOSSIDAE","Indomalayan, Palearctic",0,0
+"Tadarida ventralis","both","yes","MOLOSSIDAE","Afrotropical",0,0
+"Taphozous georgianus","both","yes","EMBALLONURIDAE","Australasian",6,0
+"Taphozous hilli","both","yes","EMBALLONURIDAE","Australasian",0,0
+"Taphozous longimanus","both","yes","EMBALLONURIDAE","Indomalayan",11,0
+"Taphozous mauritianus","both","yes","EMBALLONURIDAE","Afrotropical",3,0
+"Taphozous nudiventris","both","yes","EMBALLONURIDAE","Afrotropical, Palearctic",7,0
+"Taphozous theobaldi","both","no","EMBALLONURIDAE","Indomalayan",1,0
+"Thyroptera tricolor","both","no","THYROPTERIDAE","Neotropical",12,0
+"Tonatia bidens","both","yes","PHYLLOSTOMIDAE","Neotropical",1,0
+"Triaenops persicus","both","yes","HIPPOSIDERIDAE","Afrotropical, Indomalayan",3,1
+"Triaenops rufus","both","yes","HIPPOSIDERIDAE","Afrotropical, Indomalayan",0,0
+"Tylonycteris pachypus","both","no","VESPERTILIONIDAE","Indomalayan",14,6
+"Tylonycteris robustula","both","no","VESPERTILIONIDAE","Indomalayan",5,1
+"Uroderma magnirostrum","both","no","PHYLLOSTOMIDAE","Neotropical",3,0
+"Vampyressa bidens","both","no","PHYLLOSTOMIDAE","Neotropical",1,0
+"Vampyrodes caraccioli","both","no","PHYLLOSTOMIDAE","Neotropical",1,0
+"Vampyrum spectrum","both","yes","PHYLLOSTOMIDAE","Neotropical",3,0
+"Vespadelus regulus","both","yes","VESPERTILIONIDAE","Australasian",1,0
+"Vespadelus vulturnus","both","yes","VESPERTILIONIDAE","Australasian",4,0

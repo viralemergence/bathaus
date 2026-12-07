@@ -319,15 +319,15 @@ zbinary_fig <- vinfPlot(zbinary_brts, "#8DA0CB")
 # look at plots
 vrich_gg <- vrich_fig[[3]] + 
   scale_y_sqrt() + 
-  labs(x = " ", y = "Relative Importance (%)") +
+  labs(x = " ", y = "relative importance (%)") +
   theme(axis.title.y = element_text(size = 10, hjust = -8, vjust = 5)) +
-  ggtitle("Virus Family Richness")
+  ggtitle("virus family richness")
 
 zrich_gg <- zrich_fig[[3]] + 
   scale_y_sqrt() + 
   labs(x = " ", y = " ") +
   theme(axis.title.y = element_text(size = 10, hjust = -8, vjust = 5)) +
-  ggtitle("Zoonotic Family Richness")
+  ggtitle("zoonotic family richness")
 
 # Create the patchwork, dropping the y-axis labels from the plots, and setting
 # the margins, this adds the common label
@@ -336,7 +336,7 @@ h_patch <- vrich_gg + zrich_gg & ylab(NULL) & theme(plot.margin = margin(5.5, 5.
 # Use the tag label as a y-axis label
 png("figs/figure S3.png",width=7,height=6,units="in",res=600)
 wrap_elements(h_patch) +
-  labs(tag = "Relative Importance (%)") +
+  labs(tag = "relative importance (%)") +
   theme(
     plot.tag = element_text(size = 10),
     plot.tag.position = "bottom"
@@ -346,15 +346,15 @@ dev.off()
 # binary models
 vbinary_gg <- vbinary_fig[[3]] + 
   scale_y_sqrt() + 
-  labs(x = " ", y = "Relative Importance (%)") +
+  labs(x = " ", y = "relative importance (%)") +
   theme(axis.title.y = element_text(size = 10, hjust = -8, vjust = 5)) +
-  ggtitle("Virus Host")
+  ggtitle("virus Host")
 
 zbinary_gg <- zbinary_fig[[3]] + 
   scale_y_sqrt() + 
   labs(x = " ", y = " ") +
   theme(axis.title.y = element_text(size = 10, hjust = -8, vjust = 5)) +
-  ggtitle("Zoonotic Host")
+  ggtitle("zoonotic Host")
 
 # Create the patchwork, dropping the y-axis labels from the plots, and setting
 # the margins, this adds the common label
@@ -363,7 +363,7 @@ h_patch <- vbinary_gg + zbinary_gg & ylab(NULL) & theme(plot.margin = margin(5.5
 # Use the tag label as a y-axis label
 png("figs/figure S4.png",width=7,height=6,units="in",res=600)
 wrap_elements(h_patch) +
-  labs(tag = "Relative Importance (%)") +
+  labs(tag = "relative importance (%)") +
   theme(
     plot.tag = element_text(size = 10),
     plot.tag.position = "bottom"
@@ -436,18 +436,21 @@ png("figs/figure 2.png",width=5,height=4.5,units="in",res=600)
 ggplot(ranks, aes(x=type, y=rank, color = type)) + 
   geom_violin() +
   geom_boxplot(width = 0.20) +
-  geom_jitter(size=1,alpha=0.25,width=0.2) +
+  geom_jitter(size=1, alpha=0.25,
+              position = position_jitter(width=0.2, seed = 1738)) +
   coord_cartesian(ylim = c(63, 1)) +
   scale_y_reverse() +
   theme_bw() +
-  labs(x = "Response", y = "Predictor Rank") +
-  scale_color_manual(breaks = c("virus richness","zoonotic richness","virus host","zoonotic host"), 
+  labs(x = "response", y = "predictor rank") +
+  scale_color_manual(breaks = c("virus richness","zoonotic richness",
+                                "virus host","zoonotic host"), 
                      values = c("#E78AC3", "#FC8D62", "#66C2A5", "#8DA0CB")) +
   theme(panel.grid.major=element_blank(),
         panel.grid.minor=element_blank(),
         axis.text = element_text(size = 8),
         legend.position = "none") +
-  geom_text(data = lab, aes(x = type, y = min, label = .group), size = 3, vjust=-2, hjust = 0.5, color = "black")
+  geom_text(data = lab, aes(x = type, y = min, label = .group), size = 3, 
+            vjust=-2, hjust = 0.5, color = "black")
 dev.off()
 
 # Export pairwise and adjusted pvals for supplemental table
@@ -458,7 +461,8 @@ tabs <- summary(tabs$contrasts)
 write.csv(tabs, "flat files/rank lm.csv")
 
 # clean out everything but brts and data
-rm(list = ls()[!ls() %in% c("data","vrich_brts","no_vrich_brts","zrich_brts","no_zrich_brts","vbinary_brts",
+rm(list = ls()[!ls() %in% c("data","vrich_brts","no_vrich_brts","zrich_brts",
+                            "no_zrich_brts","vbinary_brts",
                             "no_vbinary_brts","zbinary_brts", "no_zbinary_brts")])
 
 #################### Partial Dependence plots
@@ -649,10 +653,10 @@ make_pdp_fact <- function(model, feature, var_name, pcolor) {
 
 # Synurbic pdps
 # MAKE SURE THAT DATA IS READ IN
-vsyn <- make_pdp_fact(vrich_brts, "Synurbic", "Anthropogenic Roost", "#E78AC3") 
-zsyn <- make_pdp_fact(zrich_brts, "Synurbic", "Anthropogenic Roost", "#FC8D62")
-vbsyn <- make_pdp_fact(vbinary_brts, "Synurbic", "Anthropogenic Roost", "#66C2A5")
-zbsyn <- make_pdp_fact(zbinary_brts, "Synurbic", "Anthropogenic Roost", "#8DA0CB")
+vsyn <- make_pdp_fact(vrich_brts, "Synurbic", "anthropogenic roosting ability", "#E78AC3") 
+zsyn <- make_pdp_fact(zrich_brts, "Synurbic", "anthropogenic roosting ability", "#FC8D62")
+vbsyn <- make_pdp_fact(vbinary_brts, "Synurbic", "anthropogenic roosting ability", "#66C2A5")
+zbsyn <- make_pdp_fact(zbinary_brts, "Synurbic", "anthropogenic roosting ability", "#8DA0CB")
 
 vsyn <- vsyn + 
   scale_x_discrete(breaks=c("0","1"),
@@ -688,18 +692,18 @@ rm(vsyn, zsyn, vbsyn, zbsyn)
 
 # Remaining pdps
 # starting with richness
-vrich1 <- make_pdp_cont(vrich_brts, "log_vcites","Log Virus Citation Count", "#E78AC3")
-vrich2 <- make_pdp_cont(vrich_brts, "log_cites","Log Citation Count", "#E78AC3")
-vrich3 <- make_pdp_cont(vrich_brts, "upper_elevation_m", "Upper Elevation Limit", "#E78AC3")
-vrich4 <- make_pdp_cont(vrich_brts, "X26.5_GR_MaxLong_dd", "Maximum Longitude", "#E78AC3")
-vrich5 <- make_pdp_cont(vrich_brts, "log_X26.1_GR_Area_km2","Log Geographic Area (km2)", "#E78AC3")
-vrich6 <- make_pdp_cont(vrich_brts, "log_X27.2_HuPopDen_Mean_n.km2", "Log Mean Human Density", "#E78AC3")
-vrich7 <- make_pdp_fact(vrich_brts, "Palearctic", "Palearctic", "#E78AC3")
-vrich8 <- make_pdp_cont(vrich_brts, "X26.6_GR_MinLong_dd", "Minimum Longitude", "#E78AC3")
-vrich9 <- make_pdp_cont(vrich_brts, "habitat_breadth_n", "Habitat Breadth", "#E78AC3")
-vrich10 <- make_pdp_cont(vrich_brts, "X26.2_GR_MaxLat_dd", "Maximum Latitude", "#E78AC3")
+vrich1 <- make_pdp_cont(vrich_brts, "log_vcites","log virus citation count", "#E78AC3")
+vrich2 <- make_pdp_cont(vrich_brts, "log_cites","log citation count", "#E78AC3")
+vrich3 <- make_pdp_cont(vrich_brts, "upper_elevation_m", "upper elevation limit", "#E78AC3")
+vrich4 <- make_pdp_cont(vrich_brts, "X26.5_GR_MaxLong_dd", "maximum longitude", "#E78AC3")
+vrich5 <- make_pdp_cont(vrich_brts, "log_X26.1_GR_Area_km2","log geographic area (km2)", "#E78AC3")
+vrich6 <- make_pdp_cont(vrich_brts, "log_X27.2_HuPopDen_Mean_n.km2", "log mean human density", "#E78AC3")
+vrich7 <- make_pdp_fact(vrich_brts, "Palearctic", "palearctic", "#E78AC3")
+vrich8 <- make_pdp_cont(vrich_brts, "X26.6_GR_MinLong_dd", "minimum longitude", "#E78AC3")
+vrich9 <- make_pdp_cont(vrich_brts, "habitat_breadth_n", "habitat breadth", "#E78AC3")
+vrich10 <- make_pdp_cont(vrich_brts, "X26.2_GR_MaxLat_dd", "maximum latitude", "#E78AC3")
 
-png("figs/figure S5.png", width=4,height=6.5,units="in",res=300)
+png("figs/figure S23.png", width=4,height=6.5,units="in",res=300)
 vrich1 + vrich2 + vrich3 + vrich4 + vrich5 + vrich6 + vrich7 + vrich8 + vrich9 + vrich10 + plot_layout(nrow = 5, ncol = 2, byrow = TRUE)
 dev.off()
 
@@ -707,19 +711,19 @@ dev.off()
 rm(vrich1, vrich2, vrich3, vrich4, vrich5, vrich6, vrich7, vrich8, vrich9, vrich10)
 
 # zoonotic family richness
-zrich1 <- make_pdp_cont(zrich_brts, "log_vcites","Log Virus Citation Count", "#FC8D62")
-zrich2 <- make_pdp_cont(zrich_brts, "log_cites","Log Citation Count", "#FC8D62")
-zrich3 <- make_pdp_fact(zrich_brts, "Palearctic", "Palearctic", "#FC8D62")
-zrich4 <- make_pdp_cont(vrich_brts, "habitat_breadth_n", "Habitat Breadth", "#FC8D62")
-zrich5 <- make_pdp_cont(zrich_brts, "log_X26.1_GR_Area_km2", "Log Geographic Area (km2)", "#FC8D62")
-zrich6 <- make_pdp_cont(zrich_brts, "X26.2_GR_MaxLat_dd", "Maximum Latitude", "#FC8D62")
-zrich7 <- make_pdp_cont(zrich_brts, "upper_elevation_m", "Upper Elevation Limit", "#FC8D62")
-zrich8 <- make_pdp_cont(zrich_brts, "X26.5_GR_MaxLong_dd", "Maximum Longitude", "#FC8D62")
-zrich9 <- make_pdp_cont(zrich_brts, "log_X27.2_HuPopDen_Mean_n.km2", "Log Mean Human Density", "#FC8D62")
-zrich10 <- make_pdp_cont(zrich_brts, "log_adult_body_length_mm", "Log Adult Body Length", "#FC8D62")
+zrich1 <- make_pdp_cont(zrich_brts, "log_vcites","log virus citation count", "#FC8D62")
+zrich2 <- make_pdp_cont(zrich_brts, "log_cites","log citation count", "#FC8D62")
+zrich3 <- make_pdp_fact(zrich_brts, "Palearctic", "palearctic", "#FC8D62")
+zrich4 <- make_pdp_cont(vrich_brts, "habitat_breadth_n", "habitat breadth", "#FC8D62")
+zrich5 <- make_pdp_cont(zrich_brts, "log_X26.1_GR_Area_km2", "log geographic area (km2)", "#FC8D62")
+zrich6 <- make_pdp_cont(zrich_brts, "X26.2_GR_MaxLat_dd", "maximum latitude", "#FC8D62")
+zrich7 <- make_pdp_cont(zrich_brts, "upper_elevation_m", "upper elevation limit", "#FC8D62")
+zrich8 <- make_pdp_cont(zrich_brts, "X26.5_GR_MaxLong_dd", "maximum longitude", "#FC8D62")
+zrich9 <- make_pdp_cont(zrich_brts, "log_X27.2_HuPopDen_Mean_n.km2", "log mean human density", "#FC8D62")
+zrich10 <- make_pdp_cont(zrich_brts, "log_adult_body_length_mm", "log adult body length", "#FC8D62")
 
 # save
-png("figs/figure S6.png", width=4,height=6.5,units="in",res=300)
+png("figs/figure S24.png", width=4,height=6.5,units="in",res=300)
 zrich1 + zrich2 + zrich3 + zrich4 + zrich5 + zrich6 + zrich7 + zrich8 + zrich9 + zrich10 + plot_layout(nrow = 5, ncol = 2, byrow = TRUE)
 dev.off()
 
@@ -727,38 +731,38 @@ dev.off()
 rm(zrich1, zrich2, zrich3, zrich4, zrich5, zrich6, zrich7, zrich8, zrich9, zrich10)
 
 # virus host status
-vbin1 <- make_pdp_cont(vbinary_brts, "log_vcites","Log Virus Citation Count", "#66C2A5")
-vbin2 <- make_pdp_cont(vbinary_brts, "log_cites","Log Citation Count", "#66C2A5")
-vbin3 <- make_pdp_cont(vbinary_brts, "log_X26.1_GR_Area_km2", "Log Geographic Area (km2)", "#66C2A5")
-vbin4 <- make_pdp_cont(vbinary_brts, "X26.3_GR_MinLat_dd", "Minimum Latitude", "#66C2A5")
-vbin5 <- make_pdp_cont(vbinary_brts, "X30.1_AET_Mean_mm", "Mean Monthly AET", "#66C2A5")
-vbin6 <- make_pdp_cont(vbinary_brts, "X30.2_PET_Mean_mm", "Mean Monthly PET", "#66C2A5")
-vbin7 <- make_pdp_cont(vbinary_brts, "upper_elevation_m", "Upper Elevation Limit", "#66C2A5")
-vbin8 <- make_pdp_cont(vbinary_brts, "X26.6_GR_MinLong_dd", "Minimum Longitude", "#66C2A5")
-vbin9 <- make_pdp_cont(vbinary_brts, "X28.2_Temp_Mean_01degC","Mean Monthly Temperature", "#66C2A5")
-vbin10 <- make_pdp_cont(vbinary_brts, "altitude_breadth_m", "Altitude breadth", "#66C2A5")
+vbin1 <- make_pdp_cont(vbinary_brts, "log_vcites","log virus citation count", "#66C2A5")
+vbin2 <- make_pdp_cont(vbinary_brts, "log_cites","log citation count", "#66C2A5")
+vbin3 <- make_pdp_cont(vbinary_brts, "log_X26.1_GR_Area_km2", "log geographic area (km2)", "#66C2A5")
+vbin4 <- make_pdp_cont(vbinary_brts, "X26.3_GR_MinLat_dd", "minimum latitude", "#66C2A5")
+vbin5 <- make_pdp_cont(vbinary_brts, "X30.1_AET_Mean_mm", "mean monthly AET", "#66C2A5")
+vbin6 <- make_pdp_cont(vbinary_brts, "X30.2_PET_Mean_mm", "mean monthly PET", "#66C2A5")
+vbin7 <- make_pdp_cont(vbinary_brts, "upper_elevation_m", "upper elevation limit", "#66C2A5")
+vbin8 <- make_pdp_cont(vbinary_brts, "X26.6_GR_MinLong_dd", "minimum longitude", "#66C2A5")
+vbin9 <- make_pdp_cont(vbinary_brts, "X28.2_Temp_Mean_01degC","mean monthly temperature", "#66C2A5")
+vbin10 <- make_pdp_cont(vbinary_brts, "altitude_breadth_m", "altitude breadth", "#66C2A5")
 
 # save
-png("figs/figure S7.png", width=4,height=6.5,units="in",res=300)
+png("figs/figure S25.png", width=4,height=6.5,units="in",res=300)
 vbin1 + vbin2 + vbin3 + vbin4 + vbin5 + vbin6 + vbin7 + vbin8 + vbin9 + vbin10 + plot_layout(nrow = 5, ncol = 2, byrow = TRUE)
 dev.off()
 
 rm(vbin1, vbin2, vbin3, vbin4, vbin5, vbin6, vbin7, vbin8, vbin9, vbin10)
 
 # zoonotic host models
-zbin1 <- make_pdp_cont(zbinary_brts, "log_vcites","Log Virus Citation Count", "#8DA0CB")
-zbin2 <- make_pdp_cont(zbinary_brts, "log_cites","Log Citation Count", "#8DA0CB")
-zbin3 <- make_pdp_cont(zbinary_brts, "log_X26.1_GR_Area_km2", "Log Geographic Area (km2)", "#8DA0CB")
-zbin4 <- make_pdp_cont(zbinary_brts, "X26.2_GR_MaxLat_dd","Maximum Latitude", "#8DA0CB")
-zbin5 <- make_pdp_cont(zbinary_brts,  "X30.2_PET_Mean_mm", "Mean Monthly PET", "#8DA0CB")
-zbin6 <- make_pdp_cont(zbinary_brts, "X26.6_GR_MinLong_dd", "Minimum Longitude", "#8DA0CB")
-zbin7 <- make_pdp_cont(zbinary_brts, "X26.3_GR_MinLat_dd", "Minimum Latitude", "#8DA0CB")
-zbin8 <- make_pdp_cont(zbinary_brts, "X30.1_AET_Mean_mm", "Mean Monthly AET", "#8DA0CB")
-zbin9 <- make_pdp_cont(zbinary_brts, "upper_elevation_m", "Upper Elevation Limit", "#8DA0CB")
-zbin10 <- make_pdp_cont(zbinary_brts,"log_adult_forearm_length_mm", "Log Adult Forearm Length", "#8DA0CB")
+zbin1 <- make_pdp_cont(zbinary_brts, "log_vcites","log virus citation count", "#8DA0CB")
+zbin2 <- make_pdp_cont(zbinary_brts, "log_cites","log citation count", "#8DA0CB")
+zbin3 <- make_pdp_cont(zbinary_brts, "log_X26.1_GR_Area_km2", "log geographic area (km2)", "#8DA0CB")
+zbin4 <- make_pdp_cont(zbinary_brts, "X26.2_GR_MaxLat_dd","maximum latitude", "#8DA0CB")
+zbin5 <- make_pdp_cont(zbinary_brts,  "X30.2_PET_Mean_mm", "mean monthly PET", "#8DA0CB")
+zbin6 <- make_pdp_cont(zbinary_brts, "X26.6_GR_MinLong_dd", "minimum longitude", "#8DA0CB")
+zbin7 <- make_pdp_cont(zbinary_brts, "X26.3_GR_MinLat_dd", "minimum latitude", "#8DA0CB")
+zbin8 <- make_pdp_cont(zbinary_brts, "X30.1_AET_Mean_mm", "mean monthly AET", "#8DA0CB")
+zbin9 <- make_pdp_cont(zbinary_brts, "upper_elevation_m", "upper elevation limit", "#8DA0CB")
+zbin10 <- make_pdp_cont(zbinary_brts,"log_adult_forearm_length_mm", "log adult forearm length", "#8DA0CB")
 
 # save
-png("figs/figure S8.png", width=4,height=6.5,units="in",res=300)
+png("figs/figure S26.png", width=4,height=6.5,units="in",res=300)
 zbin1 + zbin2 + zbin3 + zbin4 + zbin5 + zbin6 + zbin7 + zbin8 + zbin9 + zbin10 + plot_layout(nrow = 5, ncol = 2, byrow = TRUE)
 dev.off()
 
@@ -818,7 +822,9 @@ ggplot(rich_preds, aes((with)^(1/3))) +
         legend.title = element_text(size = 8),
         panel.grid.major = element_blank(),
         panel.grid.minor = element_blank()) +
-  labs(x = "predicted family richness", fill = "Anthropogenic Roosting", color = "Anthropogenic Roosting") +
+  labs(x = "predicted family richness", 
+       fill = "anthropogenic roosting ability", 
+       color = "anthropogenic roosting ability") +
   scale_color_manual(labels = c("no","yes","missing"),
                      values = c("#8470ff","#9DD866","#A0B1BA")) +
   scale_fill_manual(labels = c("no","yes","missing"),
@@ -883,7 +889,9 @@ ggplot(zrich_preds, aes((with)^(1/3))) +
         legend.title = element_text(size = 8),
         panel.grid.major = element_blank(),
         panel.grid.minor = element_blank()) +
-  labs(x = "predicted zoonotic family richness", fill = "Anthropogenic Roosting", color = "Anthropogenic Roosting") +
+  labs(x = "predicted zoonotic family richness", 
+       fill = "anthropogenic roosting ability", 
+       color = "anthropogenic roosting ability") +
   scale_color_manual(labels = c("no","yes","missing"),
                      values = c("#8470ff","#9DD866","#A0B1BA")) +
   scale_fill_manual(labels = c("no","yes","missing"),
@@ -893,7 +901,7 @@ ggplot(zrich_preds, aes((with)^(1/3))) +
 write.csv(zrich_preds, "flat files/zoonotic richness predictions.csv")
 
 ## density plots together for supplement
-png("figs/figure 4.png", width=6.5,height=5,units="in",res=300)
+png("figs/figure S12.png", width=6.5,height=5,units="in",res=300)
 den_rich + den_zrich + 
   plot_layout(guides = "collect") +
   plot_annotation(tag_levels = 'A') & 
@@ -1033,7 +1041,7 @@ all_zbin %>% filter(type == "with") %>% select(-dum_zvirus) -> w_zbin
 allbin <- rbind(w_vbin,w_zbin)
 
 # ggplot
-png("figs/figure 5.png", width=6,height=4.5,units="in",res=300)
+# png("figs/figure 5.png", width=6,height=4.5,units="in",res=300)
 ggplot(allbin, aes(cpred)) + 
   geom_density(aes(fill=Synurbic,color=Synurbic), alpha = 0.5) +
   facet_grid(known~outcome) +
@@ -1047,12 +1055,13 @@ ggplot(allbin, aes(cpred)) +
         panel.grid.major = element_blank(),
         panel.grid.minor = element_blank()) +
   #xlim(0,1) +
-  labs(x = expression(paste("predicted probability of hosting (",italic(P),")")), fill = "Anthropogenic Roosting", color = "Anthropogenic Roosting") +
+  labs(x = expression(paste("predicted probability of hosting (",italic(P),")")), 
+       fill = "Anthropogenic Roosting", color = "Anthropogenic Roosting") +
   scale_color_manual(labels = c("no","yes","missing"), 
                      values = c("#8470ff","#9DD866","#A0B1BA")) +
   scale_fill_manual(labels = c("no","yes","missing"), 
                     values = c("#8470ff","#9DD866","#A0B1BA"))
-dev.off()
+# dev.off()
 
 ##### scatters together for supplemental figure
 vfam_scatter <- ggplot(rich_preds, aes(with, without)) +
@@ -1094,8 +1103,9 @@ vbin_scatter <- vbin_scatter + stat_cor(method="spearman", cor.coef.name = "rho"
 zbin_scatter <- zbin_scatter + stat_cor(method="spearman", cor.coef.name = "rho") 
 
 # save
-png("figs/figure S9.png", width=6.5,height=6,units="in",res=300)
+png("figs/figure S11.png", width=6.5,height=6,units="in",res=300)
 vfam_scatter + zfam_scatter + vbin_scatter + zbin_scatter +
   plot_layout(widths = c(1, 1)) +
   plot_annotation(tag_levels = 'A')
 dev.off()
+

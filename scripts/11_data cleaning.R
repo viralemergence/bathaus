@@ -140,7 +140,8 @@ mval$comp=round(mval$comp,2)
 # ggplot of coverage
 png("figs/figure S1.png", width=9.5,height=5.5,units="in",res=600)
 mval %>% 
-  filter(!column %in% c("clade", "gen", "tip", "species", "fam", "Virus", "zVirus", "dum_virus", "dum_zvirus", "iucn2020_binomial",
+  filter(!column %in% c("clade", "gen", "tip", "species", "fam", "Virus", 
+                        "zVirus", "dum_virus", "dum_zvirus", "iucn2020_binomial",
                         "biogeographical_realm")) %>%
   ggplot(aes(comp)) +
   geom_histogram(bins = 50) +
@@ -166,7 +167,8 @@ coverage_table <- mval %>%
   filter(keep == "keep") %>%
   rename(Variable = column,
          Coverage = comp) %>%
-  filter(!Variable %in% c("clade", "gen", "tip", "species", "fam", "Virus", "zVirus", "dum_virus", "dum_zvirus",
+  filter(!Variable %in% c("clade", "gen", "tip", "species", "fam", 
+                          "Virus", "zVirus", "dum_virus", "dum_zvirus",
                           "iucn2020_binomial","biogeographical_realm")) %>%
   select(-keep) %>%
   relocate(Coverage, .after = Variable)

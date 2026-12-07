@@ -459,7 +459,6 @@ rm(overall_search, vbin_search, zbin_search, zoo_search)
 # nt - number of trees based off search grid
 # shr - optimal shrinkage value based on search grid
 # int.d - interaction depth value based on search grid
-# syn - to indicate if it is a model without synurbic as a predictor. If == "yes" then keep it, remove if anything else
 # cv_strat - change class stratify to NULL or TRUE depending on response variable (NULL for poisson and gaussian, TRUE for bernoulli)
 # hvar - the type of data being used ("full" for all variables, "no syn" for no roosting variable, "no hd" for no human density variables,
 # and "no all" for no roosting or human density variables.)
